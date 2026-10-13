@@ -413,4 +413,7 @@
     <string name="shortcut_disconnect_short">Disconnect</string>
     <string name="shortcut_disconnect_long">Disconnect from Tailscale</string>
 
+    <!-- Home screen widgets -->
+    <string name="widget_toggle_label">Tailscale toggle</string>
+    <string name="widget_toggle_description">Connect or disconnect Tailscale</string>
 </resources>
